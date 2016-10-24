@@ -116,7 +116,9 @@ Open http://[pHKondoURL]/users
 
 Has errors or a blank screen appears goto Troubleshooting And Debug section
 
-Everything ok? start to add or edit each user and set passwords
+Everything ok? 
+
+edit each user and set new passwords, or add new users.
 
 After done edit again `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change the value back to false
 
