@@ -81,6 +81,7 @@ Run:
 `git clone -b 2.8.4 http://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
 
 Set [phkondo_directory]/app/tmp directory to writable
+
 Goto -> Set Database 
 
 ### Set Database
@@ -95,6 +96,8 @@ Create a new MySQL database (`utf8_general_ci` collation), and run these two SQL
 For database data translation edit `[phkondo_directory]/app/Config/Schema/phkondodata.sql` before install
 
 Edit `[phkondo_directory]/app/Config/database.php.default`, change the details for your database connection at $default and save as `database.php`. 
+
+Goto -> Secure
 
 ### Secure
 Edit `[phkondo_directory]/app/Config/core.php` file , search for Security.salt and change some random characters.
