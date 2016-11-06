@@ -25,7 +25,7 @@ The default domain is ‘default’, therefore your locale folder would look som
 So if you need to translate pHKondo just create these po files files for your language.
 
 To create or edit your po files it’s recommended that you do not use your favorite editor.
-To create a po file for the first time for your language you should copy the entire folder to the correct location and change the the contents on default.po and cake.po files.
+To create a po file for the first time for your language you should copy the entire folder to the correct location and change the the contents on default.po, cake.po and validation.po files.
 
 Example → create Spanish this way: 
 
@@ -48,7 +48,8 @@ Unless you’re familiar with po file format, it’s quite easy to create an inv
 
 There are free tools such as PoEdit which make editing and updating your po files an easy task; especially for updating an existing po files.
 
-The three-character locale codes ( eng , por , spa ) conform to the ISO 639-2 standard.
+For database translation edit `[phkondo_directory]/app/Config/Schema/phkondodata_eng.sql` and save with your locale three-character code
 
+The three-character locale codes ( eng , por , spa, ita ) conform to the ISO 639-2 standard.
 
-For database translation edit `[phkondo_directory]/app/Config/Schema/phkondodata.sql` before install
+https://en.wikipedia.org/wiki/List_of_ISO_639-2_codes
