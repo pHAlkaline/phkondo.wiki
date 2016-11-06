@@ -48,7 +48,9 @@ Unless you’re familiar with po file format, it’s quite easy to create an inv
 
 There are free tools such as PoEdit which make editing and updating your po files an easy task; especially for updating an existing po files.
 
-For database translation edit `[phkondo_directory]/app/Config/Schema/phkondodata_eng.sql` and save with your locale three-character code
+For database translation edit `[phkondo_directory]/app/Config/Schema/phkondodata_eng.sql` translate values and save with your locale three-character code.
+
+For quick user guide edit `[phkondo_directory]/Quik-User-Guide-pHKondo-eng` translate and save with your locale three-character code.
 
 The three-character locale codes ( eng , por , spa, ita ) conform to the ISO 639-2 standard.
 
