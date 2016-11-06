@@ -1,13 +1,9 @@
 pHKondo quick guide
 
 Read the quick user guide at
+( English ) -https://raw.githubusercontent.com/pHAlkaline/phkondo/master/Quick-User-Guide-pHKondo-eng.txt
 
-https://raw.githubusercontent.com/pHAlkaline/phkondo/master/Quick-User-Guide-pHKondo-EN.txt ( English )
-
-or 
-
-https://raw.githubusercontent.com/pHAlkaline/phkondo/master/Quick-User-Guide-pHKondo-PT.txt ( Portugues )
-
+( Portugues ) - https://raw.githubusercontent.com/pHAlkaline/phkondo/master/Quick-User-Guide-pHKondo-por.txt
 
 FINAL NOTE:
 
