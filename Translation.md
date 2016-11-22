@@ -50,7 +50,7 @@ There are free tools such as PoEdit which make editing and updating your po file
 
 For database translation edit `[phkondo_directory]/app/Config/Schema/phkondodata_eng.sql` translate values and save with your locale three-character code.
 
-For quick user guide edit `[phkondo_directory]/Quik-User-Guide-pHKondo-eng` translate and save with your locale three-character code.
+For quick user guide edit `[phkondo_directory]/Quick-User-Guide-pHKondo-eng` translate and save with your locale three-character code.
 
 The three-character locale codes ( eng , por , spa, ita ) conform to the ISO 639-2 standard.
 
