@@ -66,6 +66,12 @@ Run:
 
 `git clone -b 2.9.2 http://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
 
+`cd [phkondo directory]/app/Plugin `
+
+`git clone --single-branch --branch 2.2 git://github.com/cakephp/debug_kit.git DebugKit`
+
+`git clone https://github.com/ceeram/clear_cache.git ClearCache`
+
 Set [phkondo_directory]/app/tmp directory to writable
 
 Goto -> Set Database 
