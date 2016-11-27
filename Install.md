@@ -34,7 +34,9 @@ Run:
 
 If Composer is installed globally, run:
 
-`composer create-project -s stable phalkaline/phkondo [phkondo_directory]`
+`composer create-project -s stable phalkaline/phkondo [phkondo_directory]` for stable version 
+
+`composer create-project -s dev phalkaline/phkondo [phkondo_directory]` for latest dev version
 
 Set [phkondo_directory]/app/tmp directory to writable 
 
