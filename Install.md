@@ -86,6 +86,11 @@ It may be necessary to create `vendor/cakephp`
 Rename cakephp-2.9.2 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.9.2` 
 ( it must exist 2 cakephp directories, one inside other .. dont worry )
 
+`cd [phkondo directory]/app/Plugin `
+
+`git clone --single-branch --branch 2.2 git://github.com/cakephp/debug_kit.git DebugKit`
+
+`git clone https://github.com/ceeram/clear_cache.git ClearCache`
 
 Set [phkondo_directory]/app/tmp directory to writable 
 
