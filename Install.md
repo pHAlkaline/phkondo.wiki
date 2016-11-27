@@ -21,22 +21,6 @@ Set [phkondo_directory]/app/tmp directory to writable
 
 Goto -> Set Database
 
-## Downloaded .zip from GitHub 
-
-Extract zip file to your [phkondo_directory]
-
-Download https://github.com/cakephp/cakephp/archive/2.9.2.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
-
-It may be necessary to create `vendor/cakephp`
-Rename cakephp-2.9.2 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.9.2` 
-( it must exist 2 cakephp directories, one inside other .. dont worry )
-
-
-Set [phkondo_directory]/app/tmp directory to writable 
-
-Goto -> Set Database
-
-
 ## With Composer
 
 You can install pHKondo using [Composer](https://getcomposer.org/)
@@ -83,6 +67,21 @@ Run:
 Set [phkondo_directory]/app/tmp directory to writable
 
 Goto -> Set Database 
+
+## Downloaded .zip from GitHub 
+
+Extract zip file to your [phkondo_directory]
+
+Download https://github.com/cakephp/cakephp/archive/2.9.2.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
+
+It may be necessary to create `vendor/cakephp`
+Rename cakephp-2.9.2 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.9.2` 
+( it must exist 2 cakephp directories, one inside other .. dont worry )
+
+
+Set [phkondo_directory]/app/tmp directory to writable 
+
+Goto -> Set Database
 
 ### Set Database
 Create a new MySQL database (`utf8_general_ci` collation), and run these two SQL dump files in given order:
