@@ -64,13 +64,15 @@ Run:
 
 `cd [phkondo directory] `
 
-`git clone -b 2.9.2 http://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
+`git clone -b 2.9.2 https://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
 
 `cd [phkondo directory]/app/Plugin `
 
-`git clone --single-branch --branch 2.2 git://github.com/cakephp/debug_kit.git DebugKit`
+`git clone --single-branch --branch 2.2 https://github.com/cakephp/debug_kit.git DebugKit`
 
 `git clone https://github.com/ceeram/clear_cache.git ClearCache`
+
+`git clone https://github.com/pHAlkaline/cakephp-feedback-plugin.git Feedback`
 
 Set [phkondo_directory]/app/tmp directory to writable
 
@@ -91,6 +93,8 @@ Rename cakephp-2.9.2 to cakephp to became `[phkondo_directory]/vendor/cakephp/ca
 `git clone --single-branch --branch 2.2 git://github.com/cakephp/debug_kit.git DebugKit`
 
 `git clone https://github.com/ceeram/clear_cache.git ClearCache`
+
+`git clone https://github.com/pHAlkaline/cakephp-feedback-plugin.git Feedback`
 
 Set [phkondo_directory]/app/tmp directory to writable 
 
