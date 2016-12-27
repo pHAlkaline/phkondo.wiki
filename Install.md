@@ -64,7 +64,7 @@ Run:
 
 `cd [phkondo directory] `
 
-`git clone -b 2.9.2 https://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
+`git clone -b 2.9.4 https://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
 
 `cd [phkondo directory]/app/Plugin `
 
@@ -82,10 +82,10 @@ Goto -> Set Database
 
 Extract zip file to your [phkondo_directory]
 
-Download https://github.com/cakephp/cakephp/archive/2.9.2.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
+Download https://github.com/cakephp/cakephp/archive/2.9.4.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
 
 It may be necessary to create `vendor/cakephp`
-Rename cakephp-2.9.2 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.9.2` 
+Rename cakephp-2.9.4 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.9.4` 
 ( it must exist 2 cakephp directories, one inside other .. dont worry )
 
 `cd [phkondo directory]/app/Plugin `
