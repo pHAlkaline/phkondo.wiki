@@ -116,13 +116,18 @@ Edit `[phkondo_directory]/app/Config/database.php.default`, change the details f
 Goto -> Secure
 
 ### Secure
-Edit `[phkondo_directory]/app/Config/core.php` file , search for Security.salt and change some random characters.
+
+Edit `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` if it does not exists.
+
+Edit `[phkondo_directory]/app/Config/core_phapp.php` file , search for Security.salt and change some random characters.
 
 Do the same with Security.cipherSeed but use only numbers
 
 [random generators](http://www.sethcardoza.com/tools/random-password-generator/)
 
-Save core.php
+Save core_phapp.php
+
+Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` if it does not exists.
 
 Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change value to true
 
@@ -136,10 +141,14 @@ Everything ok?
 
 edit each user and set new passwords, or add new users.
 
-After done edit again `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change the value back to false
+After done edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change the value back to false
+
+bootstrap_phapp.php also contains some other pHKondo settings, use it!!
 
 Save bootstrap_phapp.php 
 
 Open http://[pHKondoURL]/
+
+
 
 Have fun!!
