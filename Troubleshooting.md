@@ -8,9 +8,9 @@ http://book.cakephp.org/2.0/en/installation/url-rewriting.html
 
 Self-Help Troubleshooting.
 
-If you are looking for PHP Errors and Warnings, you can enable the “Debug” flags located in app/Config/core.php.
+If you are looking for PHP Errors and Warnings, you can enable the “Debug” flags located in app/Config/core_phapp.php.
 
-edit `app/Config/core.php` at line - `Configure::write('debug', 0)`.
+edit `app/Config/core_phapp.php` at line - `Configure::write('debug', 0)`.
 
 Production Mode:
 
