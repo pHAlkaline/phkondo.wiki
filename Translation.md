@@ -55,3 +55,20 @@ For quick user guide edit `[phkondo_directory]/Quick-User-Guide-pHKondo-eng` tra
 The three-character locale codes ( eng , por , spa, ita ) conform to the ISO 639-2 standard.
 
 https://en.wikipedia.org/wiki/List_of_ISO_639-2_codes
+
+How To add your new translation:
+
+Goto app/Config/bootstrap_phapp.php file and add your language here
+
+/**
+ * Languages available
+ */
+Configure::write('Config.language', 'eng');
+Configure::write('Language.list', array(
+    'eng' => 'English',
+    'ita' => 'Italiano',
+    'por' => 'Português',
+    'spa' => 'Español',
+ ));
+
+"spa","por","ita"  must be the same name as the directory inside phkondo/app directory. 
