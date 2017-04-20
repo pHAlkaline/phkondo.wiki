@@ -60,15 +60,15 @@ How To add your new translation:
 
 Goto app/Config/bootstrap_phapp.php file and add your language here
 
-/**
- * Languages available
- */
-Configure::write('Config.language', 'eng');
-Configure::write('Language.list', array(
-    'eng' => 'English',
-    'ita' => 'Italiano',
-    'por' => 'Português',
-    'spa' => 'Español',
- ));
+    /**  
+    * Languages available
+    */
+    Configure::write('Config.language', 'eng');
+    Configure::write('Language.list', array(
+        'eng' => 'English',
+        'ita' => 'Italiano',
+        'por' => 'Português',
+        'spa' => 'Español',
+    ));
 
 "spa","por","ita"  must be the same name as the directory inside phkondo/app directory. 
