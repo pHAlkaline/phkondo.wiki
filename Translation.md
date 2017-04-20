@@ -58,7 +58,7 @@ https://en.wikipedia.org/wiki/List_of_ISO_639-2_codes
 
 How To add your new translation:
 
-Goto app/Config/bootstrap_phapp.php file and add your language here
+Goto app/Config/bootstrap_phapp.php file and add your language at Language.list settings array 
 
     /**  
     * Languages available
@@ -69,6 +69,7 @@ Goto app/Config/bootstrap_phapp.php file and add your language here
         'ita' => 'Italiano',
         'por' => 'Português',
         'spa' => 'Español',
+        'xxx' => 'YOUR LANGUAGE'
     ));
 
-"spa","por","ita"  must be the same name as the directory inside phkondo/app directory. 
+"spa","por","ita" , "xxx" must be the same name as the directory inside phkondo/app directory. 
