@@ -139,7 +139,7 @@ Save bootstrap_phapp.php
 
 Open http://[pHKondoURL]/users
 
-Has errors or a blank screen appears goto Troubleshooting And Debug section
+If errors or a blank screen appears goto [Troubleshooting And Debug section]https://github.com/pHAlkaline/phkondo/wiki/Troubleshooting
 
 Everything ok? 
 
