@@ -127,7 +127,7 @@ Edit `[phkondo_directory]/app/Config/core_phapp.php` file , search for Security.
 
 Do the same with Security.cipherSeed but use only numbers
 
-[random generators](http://www.sethcardoza.com/tools/random-password-generator/)
+[example here](https://cakephp.thomasv.nl/) except our file is core_phapp.php
 
 Save core_phapp.php
 
