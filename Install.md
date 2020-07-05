@@ -28,7 +28,7 @@ Extract zip file to your [phkondo_directory]
 if you have composer instaled goto https://github.com/pHAlkaline/phkondo/wiki/Install#with-composer else continue
 
 It may be necessary to create `vendor/cakephp`
-Download https://github.com/cakephp/cakephp/archive/2.9.22.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
+Download https://github.com/cakephp/cakephp/archive/2.10.22.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
 
 Rename cakephp-2-10.22 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.10.22` 
 ( it must exist 2 cakephp directories, one inside other .. dont worry )
@@ -88,7 +88,7 @@ Run:
 
 `cd [phkondo directory] `
 
-`git clone -b 2.9.4 https://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
+`git clone -b 2.10.22 https://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
 
 `cd [phkondo directory]/app/Plugin `
 
