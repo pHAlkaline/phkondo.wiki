@@ -100,7 +100,7 @@ Run:
 
 `cd [phkondo directory]/app/Plugin `
 
-`git clone --single-branch --branch 2.2 https://github.com/cakephp/debug_kit.git DebugKit`
+`git clone --single-branch --branch 2.2.9 https://github.com/cakephp/debug_kit.git DebugKit`
 
 `git clone https://github.com/ceeram/clear_cache.git ClearCache`
 
