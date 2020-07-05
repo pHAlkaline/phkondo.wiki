@@ -25,7 +25,15 @@ Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 Extract zip file to your [phkondo_directory]
 
-if you have composer instaled goto https://github.com/pHAlkaline/phkondo/wiki/Install#with-composer else continue
+if you have composer instaled 
+
+cd [phkondo directory]
+
+composer update
+
+Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
+
+else continue
 
 It may be necessary to create `vendor/cakephp`
 Download https://github.com/cakephp/cakephp/archive/2.10.22.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
