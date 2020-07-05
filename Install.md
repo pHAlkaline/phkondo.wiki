@@ -21,6 +21,28 @@ Set [phkondo_directory]/app/tmp directory to writable
 
 Goto -> Set Database
 
+## Downloaded .zip from GitHub 
+
+Extract zip file to your [phkondo_directory]
+
+Download https://github.com/cakephp/cakephp/archive/2.9.4.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
+
+It may be necessary to create `vendor/cakephp`
+Rename cakephp-2.9.4 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.9.4` 
+( it must exist 2 cakephp directories, one inside other .. dont worry )
+
+`cd [phkondo directory]/app/Plugin `
+
+`git clone --single-branch --branch 2.2 git://github.com/cakephp/debug_kit.git DebugKit`
+
+`git clone https://github.com/ceeram/clear_cache.git ClearCache`
+
+`git clone https://github.com/pHAlkaline/cakephp-feedback-plugin.git Feedback`
+
+Set [phkondo_directory]/app/tmp directory to writable 
+
+Goto -> Set Database
+
 ## With Composer
 
 You can install pHKondo using [Composer](https://getcomposer.org/)
@@ -78,27 +100,7 @@ Set [phkondo_directory]/app/tmp directory to writable
 
 Goto -> Set Database 
 
-## Downloaded .zip from GitHub 
 
-Extract zip file to your [phkondo_directory]
-
-Download https://github.com/cakephp/cakephp/archive/2.9.4.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
-
-It may be necessary to create `vendor/cakephp`
-Rename cakephp-2.9.4 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.9.4` 
-( it must exist 2 cakephp directories, one inside other .. dont worry )
-
-`cd [phkondo directory]/app/Plugin `
-
-`git clone --single-branch --branch 2.2 git://github.com/cakephp/debug_kit.git DebugKit`
-
-`git clone https://github.com/ceeram/clear_cache.git ClearCache`
-
-`git clone https://github.com/pHAlkaline/cakephp-feedback-plugin.git Feedback`
-
-Set [phkondo_directory]/app/tmp directory to writable 
-
-Goto -> Set Database
 
 ### Set Database
 Create a new MySQL database (`utf8_general_ci` collation), and run these two SQL dump files in given order:
