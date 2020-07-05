@@ -25,15 +25,15 @@ Goto -> Set Database
 
 Extract zip file to your [phkondo_directory]
 
-Download https://github.com/cakephp/cakephp/archive/2.9.4.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
-
 It may be necessary to create `vendor/cakephp`
-Rename cakephp-2.9.4 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.9.4` 
+Download https://github.com/cakephp/cakephp/archive/2.9.22.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
+
+Rename cakephp-2-10.22 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.10.22` 
 ( it must exist 2 cakephp directories, one inside other .. dont worry )
 
 `cd [phkondo directory]/app/Plugin `
 
-`git clone --single-branch --branch 2.2 git://github.com/cakephp/debug_kit.git DebugKit`
+`git clone --single-branch --branch 2.2.9 git://github.com/cakephp/debug_kit.git DebugKit`
 
 `git clone https://github.com/ceeram/clear_cache.git ClearCache`
 
