@@ -19,7 +19,7 @@ Extract zip file to your [phkondo_directory]
 
 Set [phkondo_directory]/app/tmp directory to writable 
 
-Goto -> Set Database
+Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 ## Downloaded .zip from GitHub 
 
@@ -43,7 +43,7 @@ Rename cakephp-2-10.22 to cakephp to became `[phkondo_directory]/vendor/cakephp/
 
 Set [phkondo_directory]/app/tmp directory to writable 
 
-Goto -> Set Database
+Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 ## With Composer
 
@@ -64,7 +64,7 @@ If Composer is installed globally, run:
 
 Set [phkondo_directory]/app/tmp directory to writable 
 
-Goto -> Set Database
+Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 ## With Git and Composer 
 
@@ -78,7 +78,7 @@ Run:
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Goto -> Set Database
+Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 ## With Git
 
@@ -100,7 +100,7 @@ Run:
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Goto -> Set Database 
+Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 
 
