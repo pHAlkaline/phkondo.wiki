@@ -24,6 +24,7 @@ Goto -> Set Database
 ## Downloaded .zip from GitHub 
 
 Extract zip file to your [phkondo_directory]
+
 if you have composer instaled goto https://github.com/pHAlkaline/phkondo/wiki/Install#with-composer else continue
 
 It may be necessary to create `vendor/cakephp`
