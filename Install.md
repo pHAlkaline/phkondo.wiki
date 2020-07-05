@@ -117,7 +117,7 @@ For database data translation edit `[phkondo_directory]/app/Config/Schema/phkond
 
 Edit `[phkondo_directory]/app/Config/database.php.default`, change the details for your database connection at $default and save as `database.php`. 
 
-Goto -> Secure
+Goto ( IMPORTANT STEP ) -> https://github.com/pHAlkaline/phkondo/wiki/Install#secure
 
 ### Secure
 
