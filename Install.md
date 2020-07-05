@@ -1,6 +1,6 @@
 ### No technical knowledge?
 
-For those who have no technical knowledge, Contact [pHAlkaline](http://phalkaline.eu), commercial services and all the necessary knowledge to put this software at your service.
+For those who have no technical knowledge, Contact [pHAlkaline](http://phalkaline.eu), for all the necessary knowledge to put this software at your service.
 
 Free support at http://groups.google.com/group/phkondo
 
