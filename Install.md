@@ -27,9 +27,9 @@ Extract zip file to your [phkondo_directory]
 
 if you have composer instaled 
 
-cd [phkondo directory]
+`cd [phkondo directory]`
 
-composer update
+`composer update`
 
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
