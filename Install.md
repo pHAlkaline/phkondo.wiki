@@ -25,15 +25,17 @@ Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 Extract zip file to your [phkondo_directory]
 
-if you have composer instaled 
+if you have Composer instaled 
 
 `cd [phkondo directory]`
 
 `composer update`
 
+Set [phkondo_directory]/app/tmp directory to writable
+
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
-else continue
+else continue ..
 
 It may be necessary to create `vendor/cakephp`
 Download https://github.com/cakephp/cakephp/archive/2.10.22.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
@@ -57,7 +59,8 @@ Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 You can install pHKondo using [Composer](https://getcomposer.org/)
 
-Download Composer or update: 
+Download Composer or update:
+ 
 `composer self-update`
 
 Run:
