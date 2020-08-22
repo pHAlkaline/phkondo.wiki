@@ -132,7 +132,7 @@ in your SQL Editor/PHPMyAdmin run these two SQL dump files in given order:
 
 `[phkondo_directory]/app/Plugin/Feedback/Config/Schema/feedback.sql`
 
-### Load Table data
+### Load tables data
 `[phkondo_directory]/app/Config/Schema/phkondodata.sql`
 
 ### Translations
