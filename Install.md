@@ -115,33 +115,35 @@ Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 
 
-### Set Database
+## Set Database
 Create a new MySQL database (`utf8_general_ci` collation)
  
-## With command line ( Shell Commands )
+### With command line ( Shell Commands )
 go to [phkondo_directory]/app directory and run these commands in given order:
 
 `console/cake Migrations.migration run all`
 
 `console/cake Migrations.migration run all -p Feedback`
 
-## With SQL Files
+### With SQL Files
 in your SQL Editor/PHPMyAdmin run these two SQL dump files in given order:
 
 `[phkondo_directory]/app/Config/Schema/phkondo.sql`
 
 `[phkondo_directory]/app/Plugin/Feedback/Config/Schema/feedback.sql`
 
-## Load Table data
+### Load Table data
 `[phkondo_directory]/app/Config/Schema/phkondodata.sql`
 
+### Translations
 For database data translation edit `[phkondo_directory]/app/Config/Schema/phkondodata.sql` before install
 
 Edit `[phkondo_directory]/app/Config/database.php.default`, change the details for your database connection at $default and save as `database.php`. 
 
 Goto ( IMPORTANT STEP ) -> https://github.com/pHAlkaline/phkondo/wiki/Install#secure
 
-### Secure
+
+## Secure
 
 Edit `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` if it does not exists.
 
@@ -172,6 +174,9 @@ After done edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , sear
 bootstrap_phapp.php also contains some other pHKondo settings, use it!!
 
 Save bootstrap_phapp.php 
+
+
+## Run 
 
 Open http://[pHKondoURL]/
 
