@@ -138,6 +138,7 @@ in your SQL Editor/PHPMyAdmin run these two SQL dump files in given order:
 ### Translations
 For database data translation edit `[phkondo_directory]/app/Config/Schema/phkondodata.sql` before install
 
+### Config database access
 Edit `[phkondo_directory]/app/Config/database.php.default`, change the details for your database connection at $default and save as `database.php`. 
 
 Goto ( IMPORTANT STEP ) -> https://github.com/pHAlkaline/phkondo/wiki/Install#secure
