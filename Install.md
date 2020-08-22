@@ -116,12 +116,23 @@ Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 
 ### Set Database
-Create a new MySQL database (`utf8_general_ci` collation), and run these two SQL dump files in given order:
+Create a new MySQL database (`utf8_general_ci` collation)
+ 
+## With command line ( Shell Commands )
+go to [phkondo_directory]/app directory and run these commands in given order:
+
+`console/cake Migrations.migration run all`
+
+`console/cake Migrations.migration run all -p Feedback`
+
+## With SQL Files
+in your SQL Editor/PHPMyAdmin run these two SQL dump files in given order:
 
 `[phkondo_directory]/app/Config/Schema/phkondo.sql`
 
 `[phkondo_directory]/app/Plugin/Feedback/Config/Schema/feedback.sql`
 
+## Load Table data
 `[phkondo_directory]/app/Config/Schema/phkondodata.sql`
 
 For database data translation edit `[phkondo_directory]/app/Config/Schema/phkondodata.sql` before install
