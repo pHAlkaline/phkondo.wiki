@@ -117,7 +117,10 @@ Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 ## Set Database
 Create a new MySQL database (`utf8` charset and `utf8_general_ci` collation)
- 
+
+### Config database access
+Edit `[phkondo_directory]/app/Config/database.php.default`, change the details for your database connection at $default and save as `database.php`. 
+
 ### With command line ( Shell Commands )
 go to [phkondo_directory]/app directory and run these commands in given order:
 
@@ -137,9 +140,6 @@ in your SQL Editor/PHPMyAdmin run these two SQL dump files in given order:
 
 ### Translations
 For database data translation edit `[phkondo_directory]/app/Config/Schema/phkondodata.sql` before install
-
-### Config database access
-Edit `[phkondo_directory]/app/Config/database.php.default`, change the details for your database connection at $default and save as `database.php`. 
 
 Goto ( IMPORTANT STEP ) -> https://github.com/pHAlkaline/phkondo/wiki/Install#secure
 
