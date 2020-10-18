@@ -19,7 +19,9 @@ Extract zip file to your [phkondo_directory]
 
 Set [phkondo_directory]/app/tmp directory to writable
  
-Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php`
+Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` 
+
+Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
 
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
@@ -35,7 +37,9 @@ if you have Composer instaled
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php`
+Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` 
+
+Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
 
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
@@ -58,6 +62,8 @@ Rename cakephp-2-10.22 to cakephp to became `[phkondo_directory]/vendor/cakephp/
 Set [phkondo_directory]/app/tmp directory to writable 
 
 Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` 
+
+Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
 
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
@@ -83,6 +89,8 @@ Set [phkondo_directory]/app/tmp directory to writable
 
 Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php`
 
+Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
+
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 ## With Git and Composer 
@@ -96,6 +104,8 @@ Run:
 `composer update`
 
 Set [phkondo_directory]/app/tmp directory to writable
+
+Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
 
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
@@ -119,7 +129,9 @@ Run:
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` if it does not exists.
+Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php`
+
+Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
 
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
@@ -163,8 +175,6 @@ Do the same with Security.cipherSeed but use only numbers
 [example here](https://cakephp.thomasv.nl/) except our file is core_phapp.php
 
 Save core_phapp.php
-
-Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` if it does not exists.
 
 Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change value to true
 
