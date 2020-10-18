@@ -33,6 +33,8 @@ if you have Composer instaled
 
 Set [phkondo_directory]/app/tmp directory to writable
 
+Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php`
+
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 else continue ..
@@ -52,6 +54,8 @@ Rename cakephp-2-10.22 to cakephp to became `[phkondo_directory]/vendor/cakephp/
 `git clone https://github.com/pHAlkaline/cakephp-feedback-plugin.git Feedback`
 
 Set [phkondo_directory]/app/tmp directory to writable 
+
+Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` 
 
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
@@ -73,7 +77,9 @@ If Composer is installed globally, run:
 
 `composer create-project -s dev phalkaline/phkondo [phkondo_directory]` for latest dev version
 
-Set [phkondo_directory]/app/tmp directory to writable 
+Set [phkondo_directory]/app/tmp directory to writable
+
+Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php`
 
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
@@ -111,6 +117,8 @@ Run:
 
 Set [phkondo_directory]/app/tmp directory to writable
 
+Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` if it does not exists.
+
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 
@@ -145,8 +153,6 @@ Goto ( IMPORTANT STEP ) -> https://github.com/pHAlkaline/phkondo/wiki/Install#se
 
 
 ## Secure
-
-Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` if it does not exists.
 
 Edit `[phkondo_directory]/app/Config/core_phapp.php` file , search for Security.salt and change some random characters.
 
