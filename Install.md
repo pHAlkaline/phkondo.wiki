@@ -17,7 +17,9 @@ If you are unsure whether your server meets these requirements, please check wit
 
 Extract zip file to your [phkondo_directory]
 
-Set [phkondo_directory]/app/tmp directory to writable 
+Set [phkondo_directory]/app/tmp directory to writable
+ 
+Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php`
 
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
