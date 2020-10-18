@@ -116,7 +116,7 @@ Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 
 ## Set Database
-Create a new MySQL database (`utf8_general_ci` collation)
+Create a new MySQL database (`utf8` charset and `utf8_general_ci` collation)
  
 ### With command line ( Shell Commands )
 go to [phkondo_directory]/app directory and run these commands in given order:
