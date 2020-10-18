@@ -146,7 +146,7 @@ Goto ( IMPORTANT STEP ) -> https://github.com/pHAlkaline/phkondo/wiki/Install#se
 
 ## Secure
 
-Edit `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` if it does not exists.
+Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` if it does not exists.
 
 Edit `[phkondo_directory]/app/Config/core_phapp.php` file , search for Security.salt and change some random characters.
 
@@ -156,7 +156,7 @@ Do the same with Security.cipherSeed but use only numbers
 
 Save core_phapp.php
 
-Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` if it does not exists.
+Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` if it does not exists.
 
 Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change value to true
 
