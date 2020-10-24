@@ -41,7 +41,9 @@ Set [phkondo_directory]/app/tmp directory to writable
 
 Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` 
 
-Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
+Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php`
+
+Copy `[phkondo_directory]/app/Config/database.php.default` and save as `database.php` 
 
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
@@ -65,7 +67,9 @@ Set [phkondo_directory]/app/tmp directory to writable
 
 Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` 
 
-Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
+Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php`
+
+Copy `[phkondo_directory]/app/Config/database.php.default` and save as `database.php` 
 
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
@@ -92,6 +96,8 @@ Set [phkondo_directory]/app/tmp directory to writable
 Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php`
 
 Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
+
+Copy `[phkondo_directory]/app/Config/database.php.default` and save as `database.php`
 
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
