@@ -79,7 +79,7 @@ Download Composer or update:
 
 Run:
 
-`php composer.phar create-project -s stable phalkaline/phkondo [phkondo_directory]`
+`php composer.phar create-project phalkaline/phkondo [phkondo_directory]`
 
 If Composer is installed globally, run:
 
