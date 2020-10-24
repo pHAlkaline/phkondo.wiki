@@ -23,6 +23,8 @@ Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_p
 
 Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
 
+Copy `[phkondo_directory]/app/Config/database.php.default` and save as `database.php`
+
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 ## Downloaded .zip from GitHub 
@@ -141,7 +143,7 @@ Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 Create a new MySQL database (`utf8` charset and `utf8_general_ci` collation)
 
 ### Config database access
-Edit `[phkondo_directory]/app/Config/database.php.default`, change the details for your database connection at $default and save as `database.php`. 
+Edit `[phkondo_directory]/app/Config/database.php`, change the details for your database connection at $default and save. 
 
 ### With command line ( Shell Commands )
 go to [phkondo_directory]/app directory and run these commands in given order:
