@@ -151,14 +151,15 @@ Create a new MySQL database (`utf8` charset and `utf8_general_ci` collation)
 ### Config database access
 Edit `[phkondo_directory]/app/Config/database.php`, change the details for your database connection at $default and save. 
 
-### With command line ( Shell Commands )
+### Load database schema
+#### With command line ( Shell Commands )
 go to [phkondo_directory]/app directory and run these commands in given order:
 
 `console/cake Migrations.migration run all`
 
 `console/cake Migrations.migration run all -p Feedback`
 
-### With SQL Files
+#### With SQL Files
 in your SQL Editor/PHPMyAdmin run these two SQL dump files in given order:
 
 `[phkondo_directory]/app/Config/Schema/phkondo.sql`
