@@ -166,6 +166,8 @@ in your SQL Editor/PHPMyAdmin run these two SQL dump files in given order:
 `[phkondo_directory]/app/Plugin/Feedback/Config/Schema/feedback.sql`
 
 ### Load tables data
+in your SQL Editor/PHPMyAdmin run this SQL dump file:
+
 `[phkondo_directory]/app/Config/Schema/phkondodata.sql`
 
 ### Translations
