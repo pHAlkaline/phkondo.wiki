@@ -151,7 +151,7 @@ Create a new MySQL database (`utf8` charset and `utf8_general_ci` collation)
 ### Config database access
 Edit `[phkondo_directory]/app/Config/database.php`, change the details for your database connection at $default and save. 
 
-### Load database schema
+### Create database tables
 #### With command line ( Shell Commands )
 go to [phkondo_directory]/app directory and run these commands in given order:
 
