@@ -23,7 +23,7 @@ Extract zip file to your [phkondo_directory]
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
+Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
 ## Using Composer
 
@@ -41,7 +41,7 @@ If Composer is installed globally, run:
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
+Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
 ## With Git and Composer 
 
@@ -55,7 +55,7 @@ Run:
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
+Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
 ## Downloaded .zip from GitHub 
 
@@ -69,7 +69,7 @@ Extract zip file to your [phkondo_directory]
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
+Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
 ### without composer
 
@@ -89,7 +89,7 @@ Rename cakephp-2-10.22 to cakephp to became `[phkondo_directory]/vendor/cakephp/
 
 Set [phkondo_directory]/app/tmp directory to writable 
 
-Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
+Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
 ## With Git
 
@@ -111,7 +111,7 @@ Run:
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
+Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
 ## Manualy
   
