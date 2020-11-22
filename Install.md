@@ -13,19 +13,17 @@ Free support at http://groups.google.com/group/phkondo
 
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
 
+## Create Database
+
+Create a new MySQL database (`utf8` charset and `utf8_general_ci` collation)
+
 ## Downloaded .zip from pHKondo
 
 Extract zip file to your [phkondo_directory]
 
 Set [phkondo_directory]/app/tmp directory to writable
- 
-Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` 
 
-Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
-
-Copy `[phkondo_directory]/app/Config/database.php.default` and save as `database.php`
-
-Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
+Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 ## Downloaded .zip from GitHub 
 
@@ -39,13 +37,7 @@ if you have Composer instaled
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` 
-
-Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php`
-
-Copy `[phkondo_directory]/app/Config/database.php.default` and save as `database.php` 
-
-Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
+Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 else continue ..
 
@@ -65,13 +57,7 @@ Rename cakephp-2-10.22 to cakephp to became `[phkondo_directory]/vendor/cakephp/
 
 Set [phkondo_directory]/app/tmp directory to writable 
 
-Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` 
-
-Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php`
-
-Copy `[phkondo_directory]/app/Config/database.php.default` and save as `database.php` 
-
-Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
+Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 ## With Composer
 
@@ -93,13 +79,7 @@ If Composer is installed globally, run:
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php`
-
-Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
-
-Copy `[phkondo_directory]/app/Config/database.php.default` and save as `database.php`
-
-Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
+Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 ## With Git and Composer 
 
@@ -113,9 +93,7 @@ Run:
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
-
-Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
+Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 ## With Git
 
@@ -137,16 +115,22 @@ Run:
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php`
+Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
+
+## Manualy
+  
+Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` 
 
 Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
 
+Copy `[phkondo_directory]/app/Config/email.php.default` and save as `email.php`
+
+Copy `[phkondo_directory]/app/Config/database.php.default` and save as `database.php`
+
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
-
-
 ## Set Database
-Create a new MySQL database (`utf8` charset and `utf8_general_ci` collation)
+Create a new MySQL database (`utf8` charset and `utf8_general_ci` collation) if not already ..
 
 ### Config database access
 Edit `[phkondo_directory]/app/Config/database.php`, change the details for your database connection at $default and save. 
