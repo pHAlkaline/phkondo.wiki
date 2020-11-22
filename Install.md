@@ -29,10 +29,6 @@ Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkond
 
 You can install pHKondo using [Composer](https://getcomposer.org/)
 
-Download Composer or update:
- 
-`composer self-update`
-
 Run:
 
 `php composer.phar create-project phalkaline/phkondo [phkondo_directory]`
