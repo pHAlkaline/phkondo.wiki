@@ -29,7 +29,7 @@ Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkond
 
 Extract zip file to your [phkondo_directory]
 
-if you have Composer instaled 
+### with composer
 
 `cd [phkondo directory]`
 
@@ -39,7 +39,7 @@ Set [phkondo_directory]/app/tmp directory to writable
 
 Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
-else continue ..
+### without composer
 
 It may be necessary to create `vendor/cakephp`
 Download https://github.com/cakephp/cakephp/archive/2.10.22.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
