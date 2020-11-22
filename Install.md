@@ -25,41 +25,7 @@ Set [phkondo_directory]/app/tmp directory to writable
 
 Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
-## Downloaded .zip from GitHub 
-
-Extract zip file to your [phkondo_directory]
-
-### with composer
-
-`cd [phkondo directory]`
-
-`composer update`
-
-Set [phkondo_directory]/app/tmp directory to writable
-
-Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
-
-### without composer
-
-It may be necessary to create `vendor/cakephp`
-Download https://github.com/cakephp/cakephp/archive/2.10.22.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
-
-Rename cakephp-2-10.22 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.10.22` 
-( it must exist 2 cakephp directories, one inside other .. dont worry )
-
-`cd [phkondo directory]/app/Plugin `
-
-`git clone --single-branch --branch 2.2.9 git://github.com/cakephp/debug_kit.git DebugKit`
-
-`git clone https://github.com/ceeram/clear_cache.git ClearCache`
-
-`git clone https://github.com/pHAlkaline/cakephp-feedback-plugin.git Feedback`
-
-Set [phkondo_directory]/app/tmp directory to writable 
-
-Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
-
-## With Composer
+## Using Composer
 
 You can install pHKondo using [Composer](https://getcomposer.org/)
 
@@ -92,6 +58,40 @@ Run:
 `composer update`
 
 Set [phkondo_directory]/app/tmp directory to writable
+
+Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
+
+## Downloaded .zip from GitHub 
+
+Extract zip file to your [phkondo_directory]
+
+### with composer
+
+`cd [phkondo directory]`
+
+`composer update`
+
+Set [phkondo_directory]/app/tmp directory to writable
+
+Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
+
+### without composer
+
+It may be necessary to create `vendor/cakephp`
+Download https://github.com/cakephp/cakephp/archive/2.10.22.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
+
+Rename cakephp-2-10.22 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.10.22` 
+( it must exist 2 cakephp directories, one inside other .. dont worry )
+
+`cd [phkondo directory]/app/Plugin `
+
+`git clone --single-branch --branch 2.2.9 git://github.com/cakephp/debug_kit.git DebugKit`
+
+`git clone https://github.com/ceeram/clear_cache.git ClearCache`
+
+`git clone https://github.com/pHAlkaline/cakephp-feedback-plugin.git Feedback`
+
+Set [phkondo_directory]/app/tmp directory to writable 
 
 Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
