@@ -6,7 +6,7 @@ Free support at http://groups.google.com/group/phkondo
 
 ### Requirements
   * HTTP Server with mod_rewrite or similar.
-  * PHP 5.6 or higher.
+  * PHP =>5.6 , <8.0.0
   * PHP ext-openssl.
   * MySQL 5.1 or higher.
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
