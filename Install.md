@@ -23,7 +23,9 @@ Extract zip file to your [phkondo_directory]
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
+Open http://[pHKondoURL]/install 
+
+or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
 ## Using Composer
 
