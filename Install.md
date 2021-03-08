@@ -25,7 +25,7 @@ Set [phkondo_directory]/app/tmp directory to writable
 
 Open http://[pHKondoURL]/install 
 
-or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
+or go to manual install -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
 ## Using Composer
 
