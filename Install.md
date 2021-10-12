@@ -165,7 +165,7 @@ Edit `[phkondo_directory]/app/Config/core_phapp.php` file , search for Security.
 
 Do the same with Security.cipherSeed but use only numbers
 
-[example here](https://cakephp.thomasv.nl/) except our file is core_phapp.php
+[example here](http://www.luizz.it/479/cakephp-security-salt-e-security-cipherseed/) except our file is core_phapp.php
 
 Save core_phapp.php
 
