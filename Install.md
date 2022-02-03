@@ -10,7 +10,7 @@ Free support at http://groups.google.com/group/phkondo
   * PHP ext-openssl.
   * MySQL 5.1 or higher.
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
-  * NOT MANDATORY : To output PDF documents requires [wkhtmltopdf](https://wkhtmltopdf.org/) engine at your system  
+  * NOT MANDATORY : To output PDF documents pHKondo requires [wkhtmltopdf](https://wkhtmltopdf.org/) engine at your system  
 
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
 
