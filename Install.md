@@ -6,10 +6,11 @@ Free support at http://groups.google.com/group/phkondo
 
 ### Requirements
   * HTTP Server with mod_rewrite or similar.
-  * PHP =>5.6 , <8.0.0
+  * PHP 7
   * PHP ext-openssl.
   * MySQL 5.1 or higher.
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
+  * NOT MANDATORY : To output PDF documents requires wkhtmltopdf engine at your system [wkhtmltopdf](https://wkhtmltopdf.org/) 
 
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
 
@@ -192,6 +193,15 @@ Save bootstrap_phapp.php
 
 Open http://[pHKondoURL]/
 
+## PDF Files 
+
+To output PDF file pHKondo requires wkhtmltopdf engine at your system https://wkhtmltopdf.org/ 
+
+edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , uncomment line with CakePlugin::load('CakePdf', array('bootstrap' => true, 'routes' => false)); 
+
+next you will find settings for CakePdf, look for CakePdf.binary and set full path to your wkhtmltopdf engine ex: 'binary' => '/usr/bin/wkhtmltopdf', 
+
+look for CakePdf.phkondo.active and set 'active'=> true
 
 
 Have fun!!
