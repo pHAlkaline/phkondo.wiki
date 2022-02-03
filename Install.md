@@ -195,7 +195,7 @@ Open http://[pHKondoURL]/
 
 ## PDF Files 
 
-To output PDF file pHKondo requires wkhtmltopdf engine at your system https://wkhtmltopdf.org/ 
+To output PDF files pHKondo requires wkhtmltopdf engine at your system https://wkhtmltopdf.org/ 
 
 edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , uncomment line with CakePlugin::load('CakePdf', array('bootstrap' => true, 'routes' => false)); 
 
