@@ -11,7 +11,7 @@ edit `[phkondo_directory]/app/Config/email_notifications.php` file for email not
 
 ### pHKondo
 
-Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file for some settings like language, date format, site maintenance and other.
+Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file for some settings like language, date format, file uploads, pdf engine settings, site maintenance and other.
 
 **Language**
 
@@ -79,3 +79,7 @@ Community maintained engines:
 * pdftk (optional) See: http://www.pdflabs.com/tools/pdftk-the-pdf-toolkit
 
 _**pHKondo uses WkHtmlToPdf engine , its required to install at your system [wkhtmltopdf]( https://wkhtmltopdf.org/ ), you are free to use other engines, but we do not support this.**_
+
+Settings at 
+
+`Configure::write('CakePdf', array(...`
