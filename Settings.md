@@ -58,3 +58,24 @@ true or false , with true - Offline will destroy user sessions
 
 When your server reaches 10-04-2015 19:20 the pHKondo app will go to Maintenance mode for 2 hours and automatically logout all users. 
 This is useful when you are updating your pHKondo. 
+
+** PDF Files **
+
+pHKondo uses CakePdf lib which will use a PDF engine to convert HTML to PDF.
+
+Engines included in the plugin:
+* DomPdf (^0.8)
+* Mpdf (^8.0.4)
+* Tcpdf (^6.3)
+* WkHtmlToPdf **RECOMMENDED ENGINE**
+
+Community maintained engines:
+* [PDFreactor](https://github.com/jmischer/cake-pdfreactor)
+
+
+## Requirements
+
+* One of the following render engines: DomPdf, Mpdf, Tcpdf or wkhtmltopdf
+* pdftk (optional) See: http://www.pdflabs.com/tools/pdftk-the-pdf-toolkit
+
+pHKondo uses WkHtmlToPdf engine , its required to install at your system [wkhtmltopdf]( https://wkhtmltopdf.org/ ), you are free to other engines, but we do not support this.
