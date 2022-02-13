@@ -8,9 +8,9 @@ Free support at http://groups.google.com/group/phkondo
   * HTTP Server with mod_rewrite or similar.
   * PHP 7
   * PHP ext-openssl.
-  * MySQL 5.1 or higher.
+  * MariaDB / MySQL 5.1 or higher.
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
-  * NOT MANDATORY : To output PDF documents pHKondo requires [wkhtmltopdf](https://wkhtmltopdf.org/) engine at your system  
+  * NOT MANDATORY but To output PDF documents pHKondo requires [wkhtmltopdf](https://wkhtmltopdf.org/)  
 
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
 
@@ -74,47 +74,6 @@ Set [phkondo_directory]/app/tmp directory to writable
 
 Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
-### without composer
-
-It may be necessary to create `vendor/cakephp`
-Download https://github.com/cakephp/cakephp/archive/2.10.22.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
-
-Rename cakephp-2-10.22 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.10.22` 
-( it must exist 2 cakephp directories, one inside other .. dont worry )
-
-`cd [phkondo directory]/app/Plugin `
-
-`git clone --single-branch --branch 2.2.9 git://github.com/cakephp/debug_kit.git DebugKit`
-
-`git clone https://github.com/ceeram/clear_cache.git ClearCache`
-
-`git clone https://github.com/pHAlkaline/cakephp-feedback-plugin.git Feedback`
-
-Set [phkondo_directory]/app/tmp directory to writable 
-
-Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
-
-## With Git
-
-Run:
-
-`git clone https://github.com/pHAlkaline/phkondo.git`
-
-`cd [phkondo directory] `
-
-`git clone -b 2.10.22 https://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
-
-`cd [phkondo directory]/app/Plugin `
-
-`git clone --single-branch --branch 2.2.9 https://github.com/cakephp/debug_kit.git DebugKit`
-
-`git clone https://github.com/ceeram/clear_cache.git ClearCache`
-
-`git clone https://github.com/pHAlkaline/cakephp-feedback-plugin.git Feedback`
-
-Set [phkondo_directory]/app/tmp directory to writable
-
-Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
 ## Manualy
   
@@ -123,6 +82,8 @@ Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_p
 Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
 
 Copy `[phkondo_directory]/app/Config/email.php.default` and save as `email.php`
+
+Copy `[phkondo_directory]/app/Config/email_notifications.php.default` and save as `email_notifications.php`
 
 Copy `[phkondo_directory]/app/Config/database.php.default` and save as `database.php`
 
@@ -153,6 +114,7 @@ in your SQL Editor/PHPMyAdmin run these two SQL dump files in given order:
 in your SQL Editor/PHPMyAdmin run this SQL dump file:
 
 `[phkondo_directory]/app/Config/Schema/phkondodata.sql`
+
 
 ### Translations
 For database data translation edit `[phkondo_directory]/app/Config/Schema/phkondodata.sql` before install
@@ -196,8 +158,6 @@ Open http://[pHKondoURL]/
 ## PDF Files 
 
 To output PDF files pHKondo requires wkhtmltopdf engine at your system https://wkhtmltopdf.org/ 
-
-edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , uncomment line with CakePlugin::load('CakePdf', array('bootstrap' => true, 'routes' => false)); 
 
 next you will find settings for CakePdf, look for CakePdf.binary and set full path to your wkhtmltopdf engine ex: 'binary' => '/usr/bin/wkhtmltopdf', 
 
