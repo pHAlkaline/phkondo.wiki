@@ -157,9 +157,7 @@ bootstrap_phapp.php file also contains some other pHKondo settings, check it!!
 
 ## Run 
 
-Open http://[pHKondoURL]/
-
-Or Open http://[pHKondoURL]/install
+Open **http://[pHKondoURL]/** Or Open **http://[pHKondoURL]/install**
 
 ## PDF Files 
 
