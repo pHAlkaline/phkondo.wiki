@@ -116,10 +116,12 @@ other translated files available.
 
 `[phkondo_directory]/app/Config/Schema/phkondodata_eng.sql` English
 
-`[phkondo_directory]/app/Config/Schema/phkondodata_por.sql` Portuguese 
-
-and others....
+`[phkondo_directory]/app/Config/Schema/phkondodata_por.sql` Portuguese and others....
  
+demonstation condo data can be loaded with 
+
+`[phkondo_directory]/app/Config/Schema/phkondo-democondo.sql` .. others also available
+
 
 ### Translations
 For database data translation edit `[phkondo_directory]/app/Config/Schema/phkondodata.sql` before install
@@ -157,7 +159,7 @@ bootstrap_phapp.php file also contains some other pHKondo settings, check it!!
 
 Open http://[pHKondoURL]/
 
-Or http://[pHKondoURL]/install
+Or Open http://[pHKondoURL]/install
 
 ## PDF Files 
 
