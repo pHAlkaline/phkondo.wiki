@@ -153,7 +153,11 @@ After done edit `[phkondo_directory]/app/Config/core_phapp.php` file , search fo
 
 Save core_phapp.php 
 
-bootstrap_phapp.php file also contains some other pHKondo settings, check it!!
+edit `[phkondo_directory]/app/Config/email.php` for email.
+
+edit `[phkondo_directory]/app/Config/email_notifications.php` for email notifications.
+
+edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` for pHKondo settings.
 
 ## Run 
 
