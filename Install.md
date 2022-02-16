@@ -135,11 +135,9 @@ Do the same with Security.cipherSeed but use only numbers
 
 [example here](http://www.luizz.it/479/cakephp-security-salt-e-security-cipherseed/) except our file is core_phapp.php
 
+search for Access.open and change value to true
+
 Save core_phapp.php
-
-Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change value to true
-
-Save bootstrap_phapp.php
 
 Open http://[pHKondoURL]/users
 
@@ -149,22 +147,25 @@ Everything ok?
 
 edit each user and set new passwords, or add new users.
 
-After done edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change the value back to false
+After done edit `[phkondo_directory]/app/Config/core_phapp.php` file , search for Access.open and change the value back to false
 
-bootstrap_phapp.php also contains some other pHKondo settings, use it!!
+Save core_phapp.php 
 
-Save bootstrap_phapp.php 
-
+bootstrap_phapp.php file also contains some other pHKondo settings, check it!!
 
 ## Run 
 
 Open http://[pHKondoURL]/
 
+Or http://[pHKondoURL]/install
+
 ## PDF Files 
 
 To output PDF files pHKondo requires wkhtmltopdf engine at your system https://wkhtmltopdf.org/ 
 
-next you will find settings for CakePdf, look for CakePdf.binary and set full path to your wkhtmltopdf engine ex: 'binary' => '/usr/bin/wkhtmltopdf', 
+edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file,
+
+You will find settings for CakePdf, look for CakePdf.binary and set full path to your wkhtmltopdf engine ex: 'binary' => '/usr/bin/wkhtmltopdf', 
 
 look for CakePdf.phkondo.active and set 'active'=> true
 
