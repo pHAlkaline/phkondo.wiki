@@ -112,6 +112,14 @@ in your SQL Editor/PHPMyAdmin run this SQL dump file:
 
 `[phkondo_directory]/app/Config/Schema/phkondodata.sql`
 
+other translated files available. 
+
+`[phkondo_directory]/app/Config/Schema/phkondodata_eng.sql` English
+
+`[phkondo_directory]/app/Config/Schema/phkondodata_por.sql` Portuguese 
+
+and others....
+ 
 
 ### Translations
 For database data translation edit `[phkondo_directory]/app/Config/Schema/phkondodata.sql` before install
