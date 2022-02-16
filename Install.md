@@ -50,7 +50,7 @@ Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkond
 
 Run:
 
-`git clone https://github.com/pHAlkaline/phkondo.git`
+`git clone https://github.com/pHAlkaline/phkondo.git [phkondo directory]`
 
 `cd [phkondo directory] `
 
