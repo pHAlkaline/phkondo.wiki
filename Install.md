@@ -1,6 +1,6 @@
 ### No technical knowledge?
 
-For those who have no technical knowledge, Contact [pHAlkaline](http://phalkaline.eu), for all the necessary knowledge to put this software at your service.
+For those who have no technical knowledge, Contact [pHAlkaline](https://phalkaline.net), for all the necessary services to put this software at your service.
 
 Free support at http://groups.google.com/group/phkondo
 
@@ -10,7 +10,7 @@ Free support at http://groups.google.com/group/phkondo
   * PHP ext-openssl.
   * MariaDB / MySQL 5.1 or higher.
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
-  * NOT MANDATORY but To output PDF documents pHKondo requires [wkhtmltopdf](https://wkhtmltopdf.org/)  
+  * NOT MANDATORY, pHKondo requires [wkhtmltopdf](https://wkhtmltopdf.org/) for PDF generation. 
 
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
 
@@ -96,13 +96,6 @@ Create a new MySQL database (`utf8` charset and `utf8_general_ci` collation) if 
 Edit `[phkondo_directory]/app/Config/database.php`, change the details for your database connection at $default and save. 
 
 ### Create database tables
-#### With command line ( Shell Commands )
-go to [phkondo_directory]/app directory and run these commands in given order:
-
-`console/cake Migrations.migration run all`
-
-`console/cake Migrations.migration run all -p Feedback`
-
 #### With SQL Files
 in your SQL Editor/PHPMyAdmin run these two SQL dump files in given order:
 
