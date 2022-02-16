@@ -54,6 +54,10 @@ Run:
 
 `cd [phkondo directory] `
 
+`git tag -l`  to see Tagged versions list 
+
+`git checkout tags/[tag_name]` where [tag_name] is your selected stable version
+
 `composer update`
 
 Set [phkondo_directory]/app/tmp directory to writable
