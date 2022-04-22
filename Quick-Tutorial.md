@@ -4,7 +4,7 @@ Read the quick user guide at
 
 ( English ) -https://raw.githubusercontent.com/pHAlkaline/phkondo/master/QuickUserGuide/Quick-User-Guide-pHKondo-eng.txt 
 
-( Italianp ) - https://raw.githubusercontent.com/pHAlkaline/phkondo/master/QuickUserGuide/Quick-User-Guide-pHKondo-ita.txt
+( Italiano ) - https://raw.githubusercontent.com/pHAlkaline/phkondo/master/QuickUserGuide/Quick-User-Guide-pHKondo-ita.txt
 
 ( Português ) - https://raw.githubusercontent.com/pHAlkaline/phkondo/master/QuickUserGuide/Quick-User-Guide-pHKondo-por.txt
 
