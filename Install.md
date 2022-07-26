@@ -91,6 +91,8 @@ Copy `[phkondo_directory]/app/Config/email_notifications.php.default` and save a
 
 Copy `[phkondo_directory]/app/Config/database.php.default` and save as `database.php`
 
+Edit this files to setup your configurations
+
 Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#set-database
 
 ## Set Database
