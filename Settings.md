@@ -80,6 +80,8 @@ Community maintained engines:
 
 _**pHKondo uses WkHtmlToPdf engine , its required to install at your system [wkhtmltopdf]( https://wkhtmltopdf.org/ ), you are free to use other engines, but we do not support this.**_
 
-Settings at 
+Settings at `[phkondo_directory]/app/Config/bootstrap_phapp.php` file.
 
-`Configure::write('CakePdf', array(...`
+look for this line `Configure::write('CakePdf', array(...`
+
+important settings are CakePdf.phkondo.active must be true , and CakePdf.binary with full path to your wkhtmltopdf file.
