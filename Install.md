@@ -129,35 +129,20 @@ For database data translation edit `[phkondo_directory]/app/Config/Schema/phkond
 Goto ( IMPORTANT STEP ) -> https://github.com/pHAlkaline/phkondo/wiki/Install#secure
 
 
-## Secure
+## Secure ( IMPORTANT STEP in Manual )
 
-Edit `[phkondo_directory]/app/Config/core_phapp.php` file , search for Security.salt and change some random characters.
+Use your command line
 
-Do the same with Security.cipherSeed but use only numbers
+goto `[phkondo_directory]/app` directory.
 
-[example here](http://www.luizz.it/479/cakephp-security-salt-e-security-cipherseed/) except our file is core_phapp.php
+run these commands by this order
 
-search for Access.open and change value to true
+`Console\cake Secure`
 
-Save core_phapp.php
+`Console\cake ResetPasswords`
 
-Open http://[pHKondoURL]/users
+notice output with updated passwords
 
-If errors or a blank screen appears goto [Troubleshooting And Debug section](https://github.com/pHAlkaline/phkondo/wiki/Troubleshooting)
-
-Everything ok? 
-
-edit each user and set new passwords, or add new users.
-
-After done edit `[phkondo_directory]/app/Config/core_phapp.php` file , search for Access.open and change the value back to false
-
-Save core_phapp.php 
-
-edit `[phkondo_directory]/app/Config/email.php` for email.
-
-edit `[phkondo_directory]/app/Config/email_notifications.php` for email notifications.
-
-edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` for pHKondo settings.
 
 ## Run 
 
