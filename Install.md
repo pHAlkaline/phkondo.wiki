@@ -5,12 +5,12 @@ For those who have no technical knowledge, Contact [pHAlkaline](https://phalkali
 Free support at http://groups.google.com/group/phkondo
 
 ### Requirements
-  * HTTP Server with mod_rewrite or similar.
-  * PHP 7
-  * PHP ext-openssl.
-  * MariaDB / MySQL 5.1 or higher.
+  * HTTP Server or similar ( NGINX, IIS ).
+  * Apache. mod_rewrite is preferred, but by no means required
+  * PHP =>5.6 && <8.0.0.
+  * MySQL or similar ( MariaDB , SqlServer )
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
-  * NOT MANDATORY, pHKondo requires [wkhtmltopdf](https://wkhtmltopdf.org/) for PDF generation. 
+  * NOT MANDATORY, but requires [wkhtmltopdf](https://wkhtmltopdf.org/) for PDF generation. 
 
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
 
