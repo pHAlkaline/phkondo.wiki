@@ -26,9 +26,11 @@ Use 'eng' for English , 'por' for Portuguese, 'deu' for german , 'spa' for spani
 Your selected timezone is defined at
 
 `; Server TimeZone, Europe/Lisbon`
+
 `Config.server_timezone = Europe/Lisbon`
 
 `;User TimeZone, Europe/Lisbon`
+
 `Config.timezone = Europe/Lisbon`
 
 This setting is used on dates and time fields and database records.
