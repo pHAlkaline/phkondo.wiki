@@ -156,11 +156,11 @@ Open **http://[pHKondoURL]/** Or Open **http://[pHKondoURL]/install**
 
 To output PDF files pHKondo requires wkhtmltopdf engine at your system https://wkhtmltopdf.org/ 
 
-edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file,
+edit `[phkondo_directory]/app/Config/bootstrap_app.ini` file,
 
-You will find settings for CakePdf, look for CakePdf.binary and set full path to your wkhtmltopdf engine ex: 'binary' => '/usr/bin/wkhtmltopdf', 
+You will find settings for CakePdf
 
-look for CakePdf.phkondo.active and set 'active'=> true
-
+Look for CakePdf.binary and set full path to your wkhtmltopdf engine ex: CakePdf.binary = /usr/local/bin/wkhtmltopdf
+Look for CakePdf.phkondo.active and set true ex: CakePdf.phkondo.active = true
 
 Have fun!!
