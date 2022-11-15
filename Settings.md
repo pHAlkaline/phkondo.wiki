@@ -25,7 +25,7 @@ Use 'eng' for English , 'por' for Portuguese, 'deu' for german , 'spa' for spani
 
 Your selected timezone is defined at
 
-`; Server TimeZone, Europe/Lisbon`
+`;Server TimeZone, Europe/Lisbon`
 
 `Config.server_timezone = Europe/Lisbon`
 
@@ -42,10 +42,15 @@ list of time zones supported http://php.net/manual/en/timezones.php
 pHKondo has many fields that are “Dates” , configure 'dateFormat' and 'dateFormatSimple' to change the data format for pHKondo. 
 
 `; system and pHKondo dateFormats`
+
 `Application.databaseDateFormat = Y-m-d`
+
 `Application.dateFormat = d-m-Y H:i:s`
+
 `Application.dateFormatSimple = d-m-Y`
+
 `Application.calendarDateFormat = dd-mm-yyyy` 
+
 
 more about date format http://php.net/manual/en/function.date.php
 
