@@ -81,7 +81,7 @@ Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkond
 
 ## Manualy
   
-Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` 
+Copy `[phkondo_directory]/app/Config/core_app.php.default` and save as `core_app.php` 
 
 Copy `[phkondo_directory]/app/Config/bootstrap_app.ini.default` and save as `bootstrap_app.ini` 
 
