@@ -83,11 +83,13 @@ Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkond
   
 Copy `[phkondo_directory]/app/Config/core_phapp.php.default` and save as `core_phapp.php` 
 
-Copy `[phkondo_directory]/app/Config/bootstrap_phapp.php.default` and save as `bootstrap_phapp.php` 
+Copy `[phkondo_directory]/app/Config/bootstrap_app.ini.default` and save as `bootstrap_app.ini` 
 
 Copy `[phkondo_directory]/app/Config/email.php.default` and save as `email.php`
 
 Copy `[phkondo_directory]/app/Config/email_notifications.php.default` and save as `email_notifications.php`
+
+Copy `[phkondo_directory]/app/Config/organization.php.default` and save as `organization.php`
 
 Copy `[phkondo_directory]/app/Config/database.php.default` and save as `database.php`
 
