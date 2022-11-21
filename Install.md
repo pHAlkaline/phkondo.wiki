@@ -10,7 +10,7 @@ Free support at http://groups.google.com/group/phkondo
   * PHP =>5.6 && <8.0.0.
   * MySQL or similar ( MariaDB , SqlServer )
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
-  * Fileinfo PHP Extention
+  * Fileinfo PHP Extention Enabled
   * NOT MANDATORY, but requires [wkhtmltopdf](https://wkhtmltopdf.org/) for PDF generation. 
 
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
