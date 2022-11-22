@@ -69,7 +69,7 @@ Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkond
 
 Extract zip file to your [phkondo_directory]
 
-### with composer
+### Use composer
 
 `cd [phkondo directory]`
 
