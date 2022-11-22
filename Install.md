@@ -25,9 +25,9 @@ Extract zip file to your [phkondo_directory]
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Open http://[pHKondoURL]/install 
+Check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings)
 
-check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) or go to manual install -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
+Open http://[pHKondoURL]/install or go to manual install -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
 ## With Composer
 
@@ -45,7 +45,7 @@ If Composer is installed globally, run:
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
+Check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
 
 Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
@@ -65,7 +65,7 @@ Run:
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
+Check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
 
 Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
@@ -81,7 +81,7 @@ Extract zip file to your [phkondo_directory]
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
+Check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
 
 Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
@@ -154,7 +154,7 @@ run these commands by this order
 
 notice output with updated passwords
 
-check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
+Check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
 
 ### Run 
 
