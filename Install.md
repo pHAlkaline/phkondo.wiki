@@ -19,7 +19,7 @@ If you are unsure whether your server meets these requirements, please check wit
 
 Create a new MySQL database (`utf8` charset and `utf8_general_ci` collation)
 
-## Downloaded .zip from pHKondo
+## With downloaded .zip from pHKondo
 
 Extract zip file to your [phkondo_directory]
 
@@ -29,7 +29,7 @@ Open http://[pHKondoURL]/install
 
 or go to manual install -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
-## Using Composer
+## With Composer
 
 You can install pHKondo using [Composer](https://getcomposer.org/)
 
@@ -65,7 +65,7 @@ Set [phkondo_directory]/app/tmp directory to writable
 
 Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
-## Downloaded .zip from GitHub 
+## With downloaded .zip from GitHub 
 
 Extract zip file to your [phkondo_directory]
 
@@ -80,7 +80,7 @@ Set [phkondo_directory]/app/tmp directory to writable
 Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
 
-## Manualy
+## Manual Install
   
 Copy `[phkondo_directory]/app/Config/core_app.php.default` and save as `core_app.php` 
 
@@ -134,7 +134,7 @@ For database data translation edit `[phkondo_directory]/app/Config/Schema/phkond
 Goto ( IMPORTANT STEP ) -> https://github.com/pHAlkaline/phkondo/wiki/Install#secure
 
 
-## Secure ( IMPORTANT STEP in Manual )
+### Secure ( IMPORTANT STEP in Manual )
 
 Use your command line
 
@@ -149,7 +149,7 @@ run these commands by this order
 notice output with updated passwords
 
 
-## Run 
+### Run 
 
 Open **http://[pHKondoURL]/** Or Open **http://[pHKondoURL]/install**
 
