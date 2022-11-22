@@ -27,7 +27,7 @@ Set [phkondo_directory]/app/tmp directory to writable
 
 Open http://[pHKondoURL]/install 
 
-or go to manual install -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
+check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) or go to manual install -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
 ## With Composer
 
@@ -44,6 +44,8 @@ If Composer is installed globally, run:
 `composer create-project -s dev phalkaline/phkondo [phkondo_directory]` for latest dev version
 
 Set [phkondo_directory]/app/tmp directory to writable
+
+check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
 
 Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
@@ -63,6 +65,8 @@ Run:
 
 Set [phkondo_directory]/app/tmp directory to writable
 
+check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
+
 Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
 ## With downloaded .zip from GitHub 
@@ -76,6 +80,8 @@ Extract zip file to your [phkondo_directory]
 `composer update`
 
 Set [phkondo_directory]/app/tmp directory to writable
+
+check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
 
 Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
 
@@ -148,6 +154,7 @@ run these commands by this order
 
 notice output with updated passwords
 
+check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
 
 ### Run 
 
