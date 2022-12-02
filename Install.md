@@ -1,6 +1,6 @@
 ### No technical knowledge?
 
-For those who have no technical knowledge, Contact [pHAlkaline](https://phalkaline.net), for all the necessary services to put this software at your service.
+For those who have no technical knowledge, Contact [pHAlkaline](https://www.phalkaline.net), for all the necessary services to put this software at your service.
 
 Free support at http://groups.google.com/group/phkondo
 
@@ -11,7 +11,7 @@ Free support at http://groups.google.com/group/phkondo
   * MySQL or similar ( MariaDB , SqlServer )
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
   * Fileinfo PHP Extention Enabled
-  * NOT MANDATORY, but requires [wkhtmltopdf](https://wkhtmltopdf.org/) for PDF generation. 
+  * NOT MANDATORY, but requires [wkhtmltopdf](https://www.wkhtmltopdf.org/) for PDF generation. 
 
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
 
@@ -162,7 +162,7 @@ Open **http://[pHKondoURL]/** Or Open **http://[pHKondoURL]/install**
 
 ## PDF Files 
 
-To output PDF files pHKondo requires wkhtmltopdf engine at your system https://wkhtmltopdf.org/ 
+To output PDF files pHKondo requires wkhtmltopdf engine at your system https://www.wkhtmltopdf.org/ 
 
 edit `[phkondo_directory]/app/Config/bootstrap_app.ini` file,
 
