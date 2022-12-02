@@ -5,4 +5,4 @@ Including as main features management of properties its owners and representativ
 Free Software
 It is an excellent tool to manage your entire condo portfolio.
 
-Official website**: [https://phkondo.net](https://phkondo.net)
+Official website**: [https://www.phkondo.net](https://www.phkondo.net)
