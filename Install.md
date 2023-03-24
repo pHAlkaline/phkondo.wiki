@@ -5,10 +5,10 @@ For those who have no technical knowledge, Contact [pHAlkaline](https://phalkali
 Free support at https://groups.google.com/group/phkondo
 
 ### Requirements
-  * HTTP Server or similar ( NGINX, IIS ).
+  * HTTP Server ( APACHE2, NGINX, IIS ).
   * Apache. mod_rewrite is preferred, but by no means required
-  * PHP =>5.6 && <8.0.0.
-  * MySQL or similar ( MariaDB , SqlServer )
+  * Database ( MariaDB , MySql, SqlServer ) 
+  * PHP >7.0.0 && <8.0.0.
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
   * Fileinfo PHP Extention Enabled
   * NOT MANDATORY, but requires [wkhtmltopdf](https://www.wkhtmltopdf.org/) for PDF generation. 
