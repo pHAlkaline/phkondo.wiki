@@ -25,9 +25,9 @@ Extract zip file to your [phkondo_directory]
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings)
-
 Open http://[pHKondoURL]/install or go to manual install -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
+
+Check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings)
 
 ## With Composer
 
@@ -45,9 +45,9 @@ If Composer is installed globally, run:
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
-
 Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
+
+Check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
 
 ## With Git and Composer 
 
@@ -65,9 +65,9 @@ Run:
 
 Set [phkondo_directory]/app/tmp directory to writable
 
-Check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
-
 Open http://[pHKondoURL]/install or Goto -> https://github.com/pHAlkaline/phkondo/wiki/Install#manualy
+
+Check your settings at [https://github.com/pHAlkaline/phkondo/wiki/Settings](https://github.com/pHAlkaline/phkondo/wiki/Settings) 
 
 ## With downloaded .zip from GitHub 
 
