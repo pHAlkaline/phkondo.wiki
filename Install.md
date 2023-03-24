@@ -1,8 +1,8 @@
 ### No technical knowledge?
 
-For those who have no technical knowledge, Contact [pHAlkaline](https://www.phalkaline.net), for all the necessary services to put this software at your service.
+For those who have no technical knowledge, Contact [pHAlkaline](https://phalkaline.net), for all the necessary services to put this software at your service.
 
-Free support at http://groups.google.com/group/phkondo
+Free support at https://groups.google.com/group/phkondo
 
 ### Requirements
   * HTTP Server or similar ( NGINX, IIS ).
